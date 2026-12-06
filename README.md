@@ -3,7 +3,7 @@
 **Applied AI · machine learning · Android**
 
 MSc Applied AI, South East Technological University  
-Samsung Research and Development Institute
+Ex-Senior Software Engineer, Samsung Research and Development Institute
 
 I build and evaluate systems that have to be measured carefully: retrieval, classification, and software that runs on a device.
 
