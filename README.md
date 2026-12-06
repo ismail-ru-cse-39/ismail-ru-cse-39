@@ -1,5 +1,3 @@
-<img src="https://avatars.githubusercontent.com/u/25761805?v=4" width="118" align="right" alt="Ismail Hossain" />
-
 # Ismail Hossain
 
 **Applied AI · machine learning · Android**
@@ -35,4 +33,4 @@ Older public repositories are coursework, Android practice, and early web projec
 
 ## Contact
 
-[github.com/ismail-ru-cse-39](https://github.com/ismail-ru-cse-39)
+[LinkedIn](https://www.linkedin.com/in/md-ismail-hossain-shaikat)
